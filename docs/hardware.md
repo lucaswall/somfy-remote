@@ -43,6 +43,11 @@ Wire by **GPIO number**, never by silkscreen label:
 
 Keep the dupont leads short, 10–20 cm. Long leads are a classic source of flaky SPI.
 
+Dupont contacts also work loose in service, and a radio on a loose lead fails in a way no
+software reset clears: registers that change by themselves, a chip that will not return to
+receive. Reseating the leads and cycling power brings it back. For a permanent install,
+solder the connections or use locking connectors, with strain relief, inside a case.
+
 ### CSN on GPIO15 is a compromise
 
 GPIO15 has to be low when the board comes out of reset, and chip select idles **high**.
