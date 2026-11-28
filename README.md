@@ -253,6 +253,7 @@ src/            peripherals and wiring: radio timing, the receive interrupt, WiF
 test/           desktop unit tests (make test)
 tools/          bounded serial capture, privacy scan, config seeding
 ha/             Home Assistant side: the automation that publishes display names
+case/           printable protective box (OpenSCAD) for the board and radio as wired
 docs/           hardware, the RTS protocol, storage, configuration, code standards
 local/          gitignored: credentials, IPs, the remotes' RF address
 ```
